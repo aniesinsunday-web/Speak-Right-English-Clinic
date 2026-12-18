@@ -32,7 +32,7 @@ export default function HomePage({ words, selectedWord, onSelectDay, onNavigate 
           </p>
           <div className="hero-author">
             <span>
-              By <strong>{SITE_INFO.author}</strong> · {SITE_INFO.course}
+              By <strong>{SITE_INFO.author}</strong>
             </span>
           </div>
 
